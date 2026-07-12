@@ -1,0 +1,4 @@
+interface:
+  display_name: "반복 전달"
+  short_description: "목표부터 팀 구현·검증·재계획까지 반복 실행하는 워크플로"
+  default_prompt: "$iterative-delivery를 사용해 이 목표를 계획·구현·검증하고 완료 조건을 만족할 때까지 근거에 따라 재계획해 주세요."
