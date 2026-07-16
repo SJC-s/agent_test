@@ -58,6 +58,7 @@
 │               ├── goal-template.md
 │               └── iteration-template.md
 ├── docs/
+│   ├── codex-iterative-delivery-usage.md
 │   ├── codex-iterative-delivery.md
 │   └── scaffolding.md
 └── scripts/

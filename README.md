@@ -21,6 +21,7 @@ $iterative-delivery "목표, 완료 조건, 제약을 여기에 작성"
 
 ## 문서
 
+- [반복 전달 실전 사용법](docs/codex-iterative-delivery-usage.md)
 - [Codex CLI 반복 전달 운영 가이드](docs/codex-iterative-delivery.md)
 - [스캐폴딩 개념과 적용 기준](docs/scaffolding.md)
 
